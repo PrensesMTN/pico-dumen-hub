@@ -1,5 +1,6 @@
-.DS_Store
 __pycache__/
-*.py[cod]
-.vscode/
-.idea/
+*.pyc
+.DS_Store
+Thumbs.db
+secrets.py
+*.olean
